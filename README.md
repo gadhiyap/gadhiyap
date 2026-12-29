@@ -1,19 +1,18 @@
 ### Hi, I'm Preet 👋
 
-I'm a Lead SRE at Trading Technologies, where I help keep a 24/7 trading platform reliable and observable. 7 years in SRE.
+I'm a Lead SRE at Trading Technologies, helping keep a 24/7 trading platform reliable and observable. 7 years in SRE. I page a human only when a human is needed.
 
 **Work you can check**
 
-**[SLO burn-rate alerts for Grafana](https://github.com/gadhiyap/grafana-slo-alerts-terraform)**
+- **[SLO burn-rate alerts for Grafana](https://github.com/gadhiyap/grafana-slo-alerts-terraform):** they page on how fast the error budget is spent, not on every blip. Break the demo and you're paged in about a minute. No traffic, no alert: add an uptime check.
+- **[SLOs as code with OpenSLO](https://engineering.reputation.com/simplifying-slo-creation-with-slogen-an-openslo-based-dsl-for-sres-7066668f15f):** my published how-to.
 
-Fixed error thresholds page you for short blips and miss slow leaks. I alert on how fast the error budget is being spent, and only when a long and a short window agree. The catch: it stays quiet if traffic stops, so pair it with an "is it up" alert. Break the demo on your laptop and the page arrives in about a minute.
+**Results from a previous company**
 
-**[SLOs as code with OpenSLO](https://engineering.reputation.com/simplifying-slo-creation-with-slogen-an-openslo-based-dsl-for-sres-7066668f15f)**
+- **About 80× fewer failed or slow requests** on a customer-facing API, held for 90 days. I set the SLO and alerts; the team moved it to high-availability Kubernetes.
+- **10× lower p99 latency** on two services. I traced it to calls made one at a time and a missing index. Developers fixed both.
+- **$112K+ a year saved** on logs and metrics. I made the cuts; Finance checked the bills.
 
-I was one of the first SREs at Reputation, where reliability work started from scratch. I introduced SLOs written in YAML and published the how-to.
+**Tools:** Grafana · Prometheus · OpenTelemetry · Terraform · Kubernetes · Google Cloud · Sumo Logic
 
-**Tools:** Grafana · Prometheus · Terraform · Docker · OpenSLO · Sumo Logic
-
-Find me on [LinkedIn](https://www.linkedin.com/in/gadhiyapreet/).
-
-Off call, I'm usually on a badminton court or with my acoustic guitar.
+Off call: badminton or acoustic guitar. More on [LinkedIn](https://www.linkedin.com/in/gadhiyapreet/).
