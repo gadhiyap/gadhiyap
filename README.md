@@ -1,6 +1,6 @@
 ### Hi, I'm Preet 👋
 
-I'm a Lead SRE at Trading Technologies, helping keep a 24/7 trading platform reliable and observable. 7 years in SRE. I page a human only when a human is needed.
+I'm a Senior SRE at Trading Technologies, helping keep a 24/7 trading platform reliable and observable. 7 years in SRE. I page a human only when a human is needed.
 
 **Work you can check**
 
