@@ -10,6 +10,8 @@ I'm a Site Reliability Engineer at Trading Technologies, where I help keep a 24/
 
 **Tools:** Grafana · Loki · Tempo · Mimir · Alloy · Terraform · OpenShift
 
+**Featured project:** [grafana-slo-alerts-terraform](https://github.com/gadhiyap/grafana-slo-alerts-terraform), SLO burn-rate alerts as code that you can run on a laptop.
+
 **Say hello**
 
 I'm always happy to talk about observability, incidents or starting an SRE practice from scratch. Find me on [LinkedIn](https://www.linkedin.com/in/gadhiyapreet/).
